@@ -23,10 +23,10 @@ namespace gui
         comps.push_back(c);
     }
 
-    void GameEngine::drawRect(float x, float y, float w, float h, unsigned char r, unsigned char g, unsigned char b)
+    void GameEngine::drawRect(const Rect& r, Color c)
     {
-        SDL_SetRenderDrawColor(ren, r, g, b, 255);
-        SDL_FRect rect { x, y, w, h };
+        SDL_SetRenderDrawColor(ren, c.r, c.g, c.b, c.a);
+        SDL_FRect rect { r.x, r.y, r.w, r.h };
         SDL_RenderFillRect(ren, &rect);
     }
                 
@@ -45,8 +45,6 @@ namespace gui
                         break;
                 }
             }
-
-
             SDL_SetRenderDrawColor(ren, 30, 30, 30, 255);
             SDL_RenderClear(ren);
             for (CompPtr c : comps)

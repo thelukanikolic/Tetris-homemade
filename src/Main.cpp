@@ -10,7 +10,7 @@ class Box : public gui::GameComponent
 
         void draw(gui::GameEngine& eng) const override
         {
-            eng.drawRect(x, y, w, h, 255, 0, 0);
+            eng.drawRect(getRect(), gui::Color{ 255, 0, 0 });
         }
 
     protected:
