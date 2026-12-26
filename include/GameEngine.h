@@ -14,7 +14,7 @@ namespace gui
             ~GameEngine();
             SDL_Renderer* getRen() const { return ren; }
             void add(CompPtr c);
-            void drawRect(const Rect& r, Color c);
+            void drawRect(const Rect& rect, Color color);
             void run();
 
         private:

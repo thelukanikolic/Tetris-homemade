@@ -14,7 +14,10 @@ namespace gui
         unsigned char r, g, b, a = 255;
     };
 
-    //enum class for all key presses
+    enum class Key
+    {
+        Up, Down, Left, Right, Space, Return, Escape, Other 
+    };
 
 }
 

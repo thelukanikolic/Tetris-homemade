@@ -13,6 +13,10 @@ namespace gui
         public:
             virtual ~GameComponent() = default;
             virtual void draw(GameEngine& eng) const = 0;
+            virtual void tick(GameEngine& eng) {}
+            virtual void keyDown(Key k) {}
+            virtual void keyUp(Key k) {}
+            void setPos(float x, float y) { rect.x = x; rect.y = y; }
 
             GameComponent(const GameComponent&) = delete;
             GameComponent& operator=(const GameComponent&) = delete;
